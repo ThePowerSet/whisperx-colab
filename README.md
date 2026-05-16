@@ -3,7 +3,17 @@
 This repository contains a ready-to-use Google Colab notebook for audio transcription and diarization using [WhisperX](https://github.com/m-bain/whisperX).
 
 ## Why this notebook?
-Running Whisper locally can be resource-intensive and quickly overheat your PC. I created this notebook to easily offload the heavy lifting to Google Colab's GPUs, keeping your local machine cool and usable.
+Running Whisper locally can be resource-intensive and quickly overheat your computer. I created this notebook to easily offload the heavy lifting to Google Colab's GPUs, keeping your local machine cool and usable. And also you won't have to install the model locally and consume storage. 
+
+## Why I find this interesting
+
+Apart from the advantages above, what I think is relevant is that we are creating a virtual environment on Google Colab while also being able to use the GPU/CPU resources offered by Google for free.
+
+That can be very useful in several situations:
+
+1. You use Google Colab and cannot run/install a particular package
+2. Some packages and frameworks may not work properly on certain machines (as sometimes happens on recent MacBooks using Metal acceleration)
+3. ...
 
 ## Note on File Uploads
 Currently, the notebook relies on a manual file upload widget. While this gets the job done, it can be quite slow. 
